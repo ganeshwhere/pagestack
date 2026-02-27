@@ -4,3 +4,7 @@ lxml>=4.9.0
 readability-lxml>=0.8.1
 ebooklib>=0.18
 Pillow>=10.0.0
+PyYAML>=6.0.1
+rich>=13.7.0
+tqdm>=4.66.0
+chardet<6

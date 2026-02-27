@@ -1,0 +1,8 @@
+# PageStack default configuration
+# CLI flags always override these values.
+
+title: "Engineering Weekly"
+author: "PageStack"
+output: "engineering-weekly.epub"
+timeout: 30
+retries: 2

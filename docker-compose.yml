@@ -1,0 +1,15 @@
+services:
+  pagestack:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pagestack:latest
+    working_dir: /work
+    volumes:
+      - .:/work
+    environment:
+      # Pass through host CA bundle settings when present (corp/proxy networks).
+      - REQUESTS_CA_BUNDLE
+      - SSL_CERT_FILE
+    # Default command keeps `docker compose run pagestack` informative.
+    command: ["--help"]
